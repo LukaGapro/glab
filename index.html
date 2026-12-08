@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>G-LAB | Sports Store</title>
+<meta name="claude:search" content="G-LAB is a dark, product-focused online sports store for football jerseys, football equipment, fitness and gym gear, boxing, tennis and collectibles, with prices in Georgian lari. Browse and filter products, open product pages, add to a cart that persists, and prepare a checkout. Styled like Nike or Gymshark with a crimson accent.">
+<meta name="description" content="G-LAB sports store: football jerseys, fitness, boxing, tennis gear and collectibles in Georgia.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ann" id="top"><span id="an"></span></div>
+<header><div class="w nv">
+<button class="ib bur" data-menu aria-label="Menu" id="bm"></button>
+<a class="logo lg" href="#top" data-go="top"><img class="lm" src="assets/logo.png" alt="" width="40" height="40"><span>G<b>-</b>LAB</span></a>
+<nav class="lk" id="lk"></nav>
+<div class="ic"><button class="ib" data-search aria-label="Search" id="bs"></button><button class="ib" data-wl aria-label="Wishlist" id="bw"></button><button class="ib" data-cart aria-label="Cart" id="bc"></button></div>
+</div></header>
+
+<main class="w">
+<section class="hero">
+<div class="tx"><h1>Gear up.<br>Play hard.</h1><p>New season jerseys, gym gear and more.</p><a class="btn" href="#shop" data-go="shop:all">Shop now</a></div>
+<div class="ha" id="ha"></div>
+</section>
+<section class="sec"><div class="sh"><h2>Shop by category</h2></div><div class="cats" id="cats"></div></section>
+<section class="sec"><div class="sh"><h2>New arrivals</h2><a href="#shop" data-go="shop:all">View all</a></div><div id="new"></div></section>
+<section class="sec"><div class="sh"><h2>Best sellers</h2><a href="#shop" data-go="shop:all">View all</a></div><div id="best"></div></section>
+<section class="sec" id="shop"><div class="sh"><h2>All products</h2><span class="mu" id="cnt"></span></div>
+<div class="chips" id="chips"></div>
+<div class="tb"><input class="fi" id="sq" type="search" placeholder="Search products" aria-label="Search products">
+<label>Up to <input type="range" id="pr" min="10" step="5"><b id="pv" style="color:var(--t)"></b></label>
+<select id="so" aria-label="Sort"><option value="pop">Most popular</option><option value="new">Newest</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select></div>
+<div id="all"></div></section>
+<section class="sec" id="rvs" hidden><div class="sh"><h2>Recently viewed</h2></div><div id="rvg"></div></section>
+<section class="sec"><div class="sh"><h2>On Instagram</h2><a href="#" id="igl" target="_blank" rel="noopener">@glab.ge</a></div><div class="ig" id="ig"></div>
+<p style="margin-top:14px"><a class="btn o" id="igb" href="#" target="_blank" rel="noopener">Follow on Instagram</a></p></section>
+<section class="sec" id="about"><div class="sh"><h2>About G-LAB</h2></div><p class="ab">G-LAB is a sports store in Georgia: football jerseys and kits, football equipment, fitness and gym gear, boxing and tennis accessories, and sports collectibles.</p></section>
+</main>
+
+<footer id="contact"><div class="w"><div class="fg">
+<div><div class="logo lg"><img class="lm" src="assets/logo.png" alt="" width="40" height="40"><span>G<b>-</b>LAB</span></div><p class="mu" style="margin:10px 0;font-size:14px">Sports store in Georgia.</p><a id="fig" href="#" target="_blank" rel="noopener" class="mu" style="display:inline-flex;gap:8px;align-items:center"></a></div>
+<div><h4>Shop</h4><ul id="fs"></ul></div>
+<div><h4>Information</h4><ul><li><a href="#" data-pol="Shipping information">Shipping information</a></li><li><a href="#" data-pol="Return policy">Return policy</a></li><li><a href="#" data-pol="Privacy policy">Privacy policy</a></li></ul></div>
+<div><h4>Contact</h4><ul id="fc"></ul><form id="nf" class="nf" novalidate><input class="fi" name="e" type="email" placeholder="Email for news and offers" aria-label="Email"><button class="btn" type="submit" style="padding:8px 18px">Join</button></form><p class="mu" id="nm" style="font-size:13px;margin-top:6px"></p></div>
+</div><p class="mu" style="margin-top:30px;font-size:13px">© 2026 G-LAB. All rights reserved.</p></div></footer>
+
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+<div class="sc" id="sc"></div>
+<aside class="dr" id="dr"><div class="dh"><h2 class="f">Your cart (<span id="cc">0</span>)</h2><button class="ib" data-x2 aria-label="Close cart" id="dx"></button></div><div class="dl" id="dl"></div>
+<div class="df"><div class="row"><span class="mu">Subtotal</span><b id="sub"></b></div><p class="mu" style="font-size:13px;margin-bottom:12px">Delivery is calculated at checkout.</p><button class="btn" style="width:100%" id="co" data-co>Checkout</button></div></aside>
+<aside class="dr l" id="mm"><div class="dh"><div class="logo lg"><img class="lm" src="assets/logo.png" alt="" width="40" height="40"><span>G<b>-</b>LAB</span></div><button class="ib" data-x2 aria-label="Close menu" id="mx"></button></div><nav class="ml" id="ml"></nav></aside>
+<div class="mo" id="mo"><div class="mb" id="mb"></div></div>
+
+<script src="app.js"></script>
+</body>
+</html>
